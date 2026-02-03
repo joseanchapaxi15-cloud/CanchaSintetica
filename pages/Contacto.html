@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Sintética La Arcadia</title>
+
+  <!-- Google Font (MISMA EN TODAS) -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind solo para layout -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Estilos globales -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav class="container mx-auto flex justify-between items-center p-4">
+    <a href="/index.html" class="flex items-center gap-2">
+      <img src="/image/logo_sintetica.jpg" alt="Logo" class="h-10 w-10">
+      <span class="logo-text">Sintética La Arcadia</span>
+    </a>
+
+    <ul class="hidden md:flex gap-6">
+      <li><a href="/index.html">Inicio</a></li>
+      <li><a href="/pages/Historia.html">Historia</a></li>
+      <li><a href="/pages/Contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="px-6 max-w-3xl">
+    <h1 class="text-4xl md:text-6xl font-bold mb-6 text-white">
+      Contáctanos
+    </h1>
+    <p class="text-lg text-white">
+      Reserva tu cancha o escríbenos para más información.
+    </p>
+  </div>
+</section>
+
+<!-- FORMULARIO -->
+<main class="container mx-auto py-16 px-6">
+
+  <div class="card max-w-xl mx-auto">
+    <h2 class="text-2xl font-bold mb-6 text-green-800 text-center">
+      Formulario de Reservas
+    </h2>
+
+    <form class="space-y-4">
+
+      <div>
+        <label class="block font-semibold mb-1">Nombre</label>
+        <input type="text" required
+          class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-green-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Correo electrónico</label>
+        <input type="email" required
+          class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-green-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Teléfono</label>
+        <input type="tel" required
+          class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-green-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Fecha</label>
+        <input type="date" required
+          class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-green-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Mensaje</label>
+        <textarea rows="4" required
+          class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-green-600"></textarea>
+      </div>
+
+      <div class="flex justify-center gap-4 pt-4">
+        <button type="submit"
+          class="bg-green-700 text-white px-6 py-2 rounded hover:bg-green-800">
+          Enviar
+        </button>
+
+        <button type="reset"
+          class="border border-green-700 text-green-700 px-6 py-2 rounded hover:bg-green-100">
+          Limpiar
+        </button>
+      </div>
+
+    </form>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Sintética La Arcadia. Todos los derechos reservados.</p>
+
+  <iframe
+    class="mapa"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.76073674489!2d-78.55169872635838!3d-0.3078300353366491!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5a309e9343155%3A0x49f515a0d8018b98!2sCANCHA%20SINTETICA%20LA%20ARCADIA!5e0!3m2!1ses-419!2sec"
+    loading="lazy">
+  </iframe>
+
+  <p class="text-sm">Quito, Ecuador</p>
+</footer>
+
+</body>
+</html>

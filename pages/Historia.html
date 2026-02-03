@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historia | Sintética La Arcadia</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuración de colores -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primario: '#6CA651',
+            secundario: '#BBCB2E'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-green-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-green-800 text-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <a href="index.html" class="flex items-center space-x-2">
+        <img src="/image/logo_sintetica.jpg" alt="Logo" class="h-10 w-10 rounded-full">
+        <span class="font-bold text-lg">Sintética La Arcadia</span>
+      </a>
+
+      <nav class="space-x-6 hidden md:block">
+        <a href="/index.html" class="hover:text-green-300">Inicio</a>
+        <a href="/pages/Historia.html" class="text-green-300 font-semibold">Historia</a>
+        <a href="/pages/Contacto.html" class="hover:text-green-300">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-primario text-white py-20 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Nuestra Historia</h1>
+    <p class="text-lg max-w-2xl mx-auto">
+      Donde el fútbol, la amistad y los sueños se encuentran
+    </p>
+  </section>
+
+  <!-- Contenido -->
+  <main class="container mx-auto px-6 py-16 max-w-4xl">
+
+    <article class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+
+      <p>
+        La <strong>Cancha Sintética La Arcadia</strong> nació de un sueño compartido entre vecinos y amantes del fútbol
+        en el sur de Quito. Años atrás, este espacio era solo un terreno vacío donde niños y jóvenes improvisaban
+        partidos usando piedras como arcos y una pelota gastada.
+      </p>
+
+      <p>
+        Con el paso del tiempo, ese lugar se convirtió en un punto de encuentro lleno de risas, esfuerzo y pasión.
+        La idea de crear una cancha sintética surgió con un objetivo claro: ofrecer un espacio seguro, moderno y
+        accesible donde la comunidad pudiera reunirse, competir y fortalecer la amistad.
+      </p>
+
+      <p>
+        Gracias al trabajo constante, el apoyo del barrio y el amor por el deporte, La Arcadia fue tomando forma.
+        Se instalaron luces para partidos nocturnos, césped sintético de alta calidad y áreas de descanso para
+        disfrutar antes y después de cada encuentro.
+      </p>
+
+      <p>
+        Hoy en día, <strong>Sintética La Arcadia</strong> no es solo una cancha, es un lugar donde nacen historias,
+        se celebran goles inolvidables y se crean recuerdos que perduran. Cada partido es una nueva oportunidad
+        para vivir la pasión del fútbol en un ambiente familiar y amigable.
+      </p>
+
+      <p class="font-semibold text-green-700">
+        La Arcadia es y seguirá siendo la casa del fútbol, la amistad y la comunidad.
+      </p>
+
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-green-800 text-white py-8 mt-10">
+    <div class="container mx-auto text-center space-y-4">
+      <p>&copy; 2026 Sintética La Arcadia. Todos los derechos reservados.</p>
+      <p class="text-sm">Quito, Ecuador</p>
+    </div>
+  </footer>
+
+</body>
+</html>
